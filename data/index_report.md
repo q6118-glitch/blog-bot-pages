@@ -1,0 +1,129 @@
+# Index report 2026-12-06
+
+## en: 11/40 indexed
+- https://fixwise2.blogspot.com/2026/12/phone-hacked-code-how-to-check-clear.html
+  - جوجل اكتشفه لكن ما زحف عليه بعد (انتظار) | requests: 1 | last check: 2026-12-06
+- https://fixwise2.blogspot.com/2026/12/iphone-wont-recognize-my-face-quick.html
+  - جوجل اكتشفه لكن ما زحف عليه بعد (انتظار) | requests: 1 | last check: 2026-12-06
+- https://fixwise2.blogspot.com/2026/12/whatsapp-not-playing-sound-quick-fixes.html
+  - جوجل اكتشفه لكن ما زحف عليه بعد (انتظار) | requests: 1 | last check: 2026-12-06
+- https://fixwise2.blogspot.com/2026/12/privacy-settings-on-phone-iphone-secure.html
+  - جوجل اكتشفه لكن ما زحف عليه بعد (انتظار) | requests: 1 | last check: 2026-12-06
+- https://fixwise2.blogspot.com/2026/12/phone-wi-fi-not-working-but-laptop-is.html
+  - جوجل اكتشفه لكن ما زحف عليه بعد (انتظار) | requests: 1 | last check: 2026-12-06
+- https://fixwise2.blogspot.com/2026/12/iphone-battery-replacement-cost.html
+  - جوجل اكتشفه لكن ما زحف عليه بعد (انتظار) | requests: 1 | last check: 2026-12-06
+- https://fixwise2.blogspot.com/2026/12/fix-snapchat-notification-settings-not.html
+  - جوجل زحف عليه ورفض فهرسته: غالبا المحتوى ضعيف او يشبه غيره، حسّنه | requests: 1 | last check: 2026-12-06
+- https://fixwise2.blogspot.com/2026/12/phone-lagging-and-heating-up-causes-and.html
+  - جوجل ما اكتشفه بعد | requests: 1 | last check: 2026-12-06
+- https://fixwise2.blogspot.com/2026/12/tiktok-notifications-not-working.html
+  - جوجل زحف عليه ورفض فهرسته: غالبا المحتوى ضعيف او يشبه غيره، حسّنه | requests: 1 | last check: 2026-12-06
+- https://fixwise2.blogspot.com/2026/11/iphone-battery-logo-meaning-colors-and.html
+  - جوجل اكتشفه لكن ما زحف عليه بعد (انتظار) | requests: 1 | last check: 2026-12-06
+- https://fixwise2.blogspot.com/2026/11/why-does-my-phone-lagging-causes-and.html
+  - جوجل ما اكتشفه بعد | requests: 0 | last check: 2026-12-06
+- https://fixwise2.blogspot.com/2026/11/whatsapp-backup-kaise-band-kare-stop.html
+  - جوجل زحف عليه ورفض فهرسته: غالبا المحتوى ضعيف او يشبه غيره، حسّنه | requests: 0 | last check: 2026-12-06
+- https://fixwise2.blogspot.com/2026/11/iphone-keeps-dropping-calls-here-is-how.html
+  - جوجل اكتشفه لكن ما زحف عليه بعد (انتظار) | requests: 0 | last check: 2026-12-06
+- https://fixwise2.blogspot.com/2026/11/phone-not-charging-here-is-how-to-fix.html
+  - جوجل اكتشفه لكن ما زحف عليه بعد (انتظار) | requests: 0 | last check: 2026-12-06
+- https://fixwise2.blogspot.com/2026/11/phone-storage-full-but-i-have-icloud.html
+  - جوجل اكتشفه لكن ما زحف عليه بعد (انتظار) | requests: 0 | last check: 2026-12-06
+- https://fixwise2.blogspot.com/2026/11/hotspot-not-working-on-ps5-how-to-fix.html
+  - جوجل زحف عليه ورفض فهرسته: غالبا المحتوى ضعيف او يشبه غيره، حسّنه | requests: 0 | last check: 2026-12-06
+- https://fixwise2.blogspot.com/2026/11/hotspot-not-working-on-pc-step-by-step.html
+  - الصفحة تحوّل لرابط ثاني | requests: 0 | last check: 2026-12-06
+- https://fixwise2.blogspot.com/2026/11/telegram-not-official-account-meaning.html
+  - الصفحة تحوّل لرابط ثاني | requests: 0 | last check: 2026-12-06
+- https://fixwise2.blogspot.com/2026/11/phone-hacked-notification-real-threat.html
+  - جوجل اكتشفه لكن ما زحف عليه بعد (انتظار) | requests: 0 | last check: 2026-12-06
+- https://fixwise2.blogspot.com/2026/11/android-not-auto-rotating-fix-screen.html
+  - الصفحة تحوّل لرابط ثاني | requests: 0 | last check: 2026-12-06
+- https://fixwise2.blogspot.com/2026/11/phone-slow-after-update-why-it-happens.html
+  - جوجل اكتشفه لكن ما زحف عليه بعد (انتظار) | requests: 0 | last check: 2026-12-06
+- https://fixwise2.blogspot.com/2026/11/whatsapp-notification-sound-change.html
+  - الصفحة تحوّل لرابط ثاني | requests: 0 | last check: 2026-12-06
+- https://fixwise2.blogspot.com/2026/11/iphone-keeps-turning-off-fix-random.html
+  - جوجل اكتشفه لكن ما زحف عليه بعد (انتظار) | requests: 0 | last check: 2026-12-06
+- https://fixwise2.blogspot.com/p/editorial-policy.html
+  - جوجل ما اكتشفه بعد | requests: 0 | last check: 2026-12-06
+- https://fixwise2.blogspot.com/p/disclaimer.html
+  - جوجل ما اكتشفه بعد | requests: 0 | last check: 2026-12-06
+- https://fixwise2.blogspot.com/p/terms-of-use.html
+  - جوجل ما اكتشفه بعد | requests: 0 | last check: 2026-12-06
+- https://fixwise2.blogspot.com/p/privacy-policy.html
+  - جوجل ما اكتشفه بعد | requests: 0 | last check: 2026-12-06
+- https://fixwise2.blogspot.com/p/contact.html
+  - جوجل ما اكتشفه بعد | requests: 0 | last check: 2026-12-06
+- https://fixwise2.blogspot.com/p/about.html
+  - جوجل ما اكتشفه بعد | requests: 0 | last check: 2026-12-06
+
+## ar: 0/33 indexed
+- https://hallaha2.blogspot.com/2026/12/blog-post_06.html
+  - جوجل ما اكتشفه بعد | requests: 1 | last check: 2026-12-06
+- https://hallaha2.blogspot.com/2026/12/blog-post_520.html
+  - جوجل ما اكتشفه بعد | requests: 1 | last check: 2026-12-06
+- https://hallaha2.blogspot.com/2026/12/blog-post_05.html
+  - جوجل ما اكتشفه بعد | requests: 1 | last check: 2026-12-06
+- https://hallaha2.blogspot.com/2026/12/2026.html
+  - جوجل اكتشفه لكن ما زحف عليه بعد (انتظار) | requests: 1 | last check: 2026-12-06
+- https://hallaha2.blogspot.com/2026/12/blog-post_285.html
+  - جوجل ما اكتشفه بعد | requests: 1 | last check: 2026-12-06
+- https://hallaha2.blogspot.com/2026/12/blog-post_04.html
+  - جوجل اكتشفه لكن ما زحف عليه بعد (انتظار) | requests: 1 | last check: 2026-12-06
+- https://hallaha2.blogspot.com/2026/12/blog-post_354.html
+  - جوجل ما اكتشفه بعد | requests: 1 | last check: 2026-12-06
+- https://hallaha2.blogspot.com/2026/12/blog-post_03.html
+  - جوجل اكتشفه لكن ما زحف عليه بعد (انتظار) | requests: 1 | last check: 2026-12-06
+- https://hallaha2.blogspot.com/2026/12/blog-post_02.html
+  - جوجل اكتشفه لكن ما زحف عليه بعد (انتظار) | requests: 1 | last check: 2026-12-06
+- https://hallaha2.blogspot.com/2026/12/x.html
+  - جوجل ما اكتشفه بعد | requests: 1 | last check: 2026-12-06
+- https://hallaha2.blogspot.com/2026/12/whatsapp-ma-dp-photo.html
+  - جوجل اكتشفه لكن ما زحف عليه بعد (انتظار) | requests: 0 | last check: 2026-12-06
+- https://hallaha2.blogspot.com/2026/12/blog-post.html
+  - جوجل اكتشفه لكن ما زحف عليه بعد (انتظار) | requests: 0 | last check: 2026-12-06
+- https://hallaha2.blogspot.com/2026/11/googletwostepverificationguide.html
+  - جوجل اكتشفه لكن ما زحف عليه بعد (انتظار) | requests: 0 | last check: 2026-12-06
+- https://hallaha2.blogspot.com/2026/11/blog-post_30.html
+  - جوجل اكتشفه لكن ما زحف عليه بعد (انتظار) | requests: 0 | last check: 2026-12-06
+- https://hallaha2.blogspot.com/2026/11/blog-post_982.html
+  - جوجل ما اكتشفه بعد | requests: 0 | last check: 2026-12-06
+- https://hallaha2.blogspot.com/2026/11/blog-post_789.html
+  - جوجل اكتشفه لكن ما زحف عليه بعد (انتظار) | requests: 0 | last check: 2026-12-06
+- https://hallaha2.blogspot.com/2026/11/blog-post_507.html
+  - جوجل اكتشفه لكن ما زحف عليه بعد (انتظار) | requests: 0 | last check: 2026-12-06
+- https://hallaha2.blogspot.com/2026/11/blog-post_29.html
+  - جوجل اكتشفه لكن ما زحف عليه بعد (انتظار) | requests: 0 | last check: 2026-12-06
+- https://hallaha2.blogspot.com/2026/11/6.html
+  - جوجل اكتشفه لكن ما زحف عليه بعد (انتظار) | requests: 0 | last check: 2026-12-06
+- https://hallaha2.blogspot.com/2026/11/blog-post_999.html
+  - جوجل اكتشفه لكن ما زحف عليه بعد (انتظار) | requests: 0 | last check: 2026-12-06
+- https://hallaha2.blogspot.com/2026/11/blog-post_24.html
+  - جوجل اكتشفه لكن ما زحف عليه بعد (انتظار) | requests: 0 | last check: 2026-12-06
+- https://hallaha2.blogspot.com/2026/11/blog-post_546.html
+  - جوجل اكتشفه لكن ما زحف عليه بعد (انتظار) | requests: 0 | last check: 2026-12-06
+- https://hallaha2.blogspot.com/2026/11/blog-post_22.html
+  - جوجل اكتشفه لكن ما زحف عليه بعد (انتظار) | requests: 0 | last check: 2026-12-06
+- https://hallaha2.blogspot.com/2026/11/blog-post_20.html
+  - جوجل اكتشفه لكن ما زحف عليه بعد (انتظار) | requests: 0 | last check: 2026-12-06
+- https://hallaha2.blogspot.com/2026/11/blog-post_277.html
+  - جوجل اكتشفه لكن ما زحف عليه بعد (انتظار) | requests: 0 | last check: 2026-12-06
+- https://hallaha2.blogspot.com/2026/11/blog-post_19.html
+  - جوجل اكتشفه لكن ما زحف عليه بعد (انتظار) | requests: 0 | last check: 2026-12-06
+- https://hallaha2.blogspot.com/2026/11/blog-post.html
+  - جوجل اكتشفه لكن ما زحف عليه بعد (انتظار) | requests: 0 | last check: 2026-12-06
+- https://hallaha2.blogspot.com/p/blog-page_19.html
+  - جوجل ما اكتشفه بعد | requests: 0 | last check: 2026-12-06
+- https://hallaha2.blogspot.com/p/blog-page_359.html
+  - جوجل ما اكتشفه بعد | requests: 0 | last check: 2026-12-06
+- https://hallaha2.blogspot.com/p/blog-page_387.html
+  - جوجل ما اكتشفه بعد | requests: 0 | last check: 2026-12-06
+- https://hallaha2.blogspot.com/p/blog-page_212.html
+  - جوجل ما اكتشفه بعد | requests: 0 | last check: 2026-12-06
+- https://hallaha2.blogspot.com/p/blog-page_18.html
+  - جوجل ما اكتشفه بعد | requests: 0 | last check: 2026-12-06
+- https://hallaha2.blogspot.com/p/blog-page.html
+  - جوجل ما اكتشفه بعد | requests: 0 | last check: 2026-12-06
