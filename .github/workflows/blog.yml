@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       command:
-        description: "post | setup | theme"
+        description: "post | setup | theme | index"
         default: "post"
         required: true
       force:
@@ -24,7 +24,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install requests
+      - run: pip install requests google-auth
       - run: python blogbot.py ${{ github.event.inputs.command || 'post' }}
         env:
           FORCE: ${{ github.event.inputs.force || '0' }}
@@ -42,9 +42,12 @@ jobs:
           TRENDS: ${{ vars.TRENDS }}
           TREND_SHARE: ${{ vars.TREND_SHARE }}
           MIN_CONFIDENCE: ${{ vars.MIN_CONFIDENCE }}
+          INDEX_TOTAL: ${{ vars.INDEX_TOTAL }}
+          INDEX_PER_BLOG: ${{ vars.INDEX_PER_BLOG }}
           G_CLIENT_ID: ${{ secrets.G_CLIENT_ID }}
           G_CLIENT_SECRET: ${{ secrets.G_CLIENT_SECRET }}
           G_REFRESH_TOKEN: ${{ secrets.G_REFRESH_TOKEN }}
+          G_SA_JSON: ${{ secrets.G_SA_JSON }}
           BLOG_ID_EN: ${{ secrets.BLOG_ID_EN }}
           BLOG_ID_AR: ${{ secrets.BLOG_ID_AR }}
           BLOG_URL_EN: ${{ secrets.BLOG_URL_EN }}
