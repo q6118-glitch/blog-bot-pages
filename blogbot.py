@@ -4,14 +4,16 @@
   python blogbot.py setup          create required pages + build themes into dist/
   python blogbot.py theme          rebuild themes only
   python blogbot.py token          one-time: get G_REFRESH_TOKEN (run on a computer, needs G_CLIENT_ID/G_CLIENT_SECRET)
+  python blogbot.py index [en|ar]  check which pages Google indexed (URL Inspection API) and request indexing for the rest
 Env: GLM_API_KEY (primary writer), GEMINI_API_KEY (fallback), G_CLIENT_ID, G_CLIENT_SECRET, G_REFRESH_TOKEN, BLOG_ID_EN, BLOG_ID_AR,
      BLOG_URL_EN, BLOG_URL_AR, CONTACT_EMAIL
 Optional knobs (env / GitHub repo variables): GLM_MODEL, GLM_THINKING, DRAFT=1, REVIEW=0, WORDS_MIN, WORDS_MAX,
-     RELATED_LINKS, RAMP1, RAMP2, MAX_PER_DAY, SKIP_CHANCE, GEMINI_MODEL, FORCE=1
+     RELATED_LINKS, RAMP1, RAMP2, MAX_PER_DAY, SKIP_CHANCE, GEMINI_MODEL, FORCE=1,
+     INDEX_PER_BLOG (10), INDEX_TOTAL (20; set 10 to split 5/5), INDEX_RETRY_DAYS (3), INDEX_MAX_TRIES (4), INSPECT_MAX (60)
+Indexing requests need G_SA_JSON (Google service account JSON, added as Owner in Search Console); checking works without it.
 """
 import os, sys, re, json, time, random, hashlib, base64, html, datetime as dt
 import xml.etree.ElementTree as ET
-import subprocess, io
 from pathlib import Path
 from urllib.parse import quote
 
@@ -31,8 +33,6 @@ SET = {
     "draft": E("DRAFT", "0") == "1",             # 1 = save as drafts in Blogger so you can review before publishing
     "min_conf": int(E("MIN_CONFIDENCE", 8)),     # reviewer confidence (1-10) needed to publish live; lower goes to drafts
     "related_links": int(E("RELATED_LINKS", 3)),
-    "pollinations": E("POLLINATIONS", "0") == "1",  # anonymous Pollinations adds a watermark, so it is off unless you opt in
-    "images": E("IMAGES", "1") == "1",             # real illustration per article (Cloudflare Workers AI FLUX, else Pollinations)
     "grounding": E("GROUNDING", "1") == "1",       # use Gemini + Google Search for live research and fact-checking
     "trends": E("TRENDS", "1") == "1",             # look at Google Trends (last 24h) for topics
     "trend_share": float(E("TREND_SHARE", 0.35)),  # share of articles taken from trends when a fitting one exists # internal links to older posts at the end of each article
@@ -482,6 +482,18 @@ def save(lang, st):
 def norm(s):
     return re.findall(r"\w+", s.lower())
 
+HINGLISH = {"kaise", "kare", "karen", "kar", "kaisa", "kya", "hai", "hain", "nahi", "nahin",
+            "mein", "karna", "kyun", "kyu", "kaam", "chalu", "tarika", "wala", "wali",
+            "batao", "kharab", "sahi", "kaun", "kab", "kahan", "kisi", "apne", "mera", "meri"}
+
+def bad_kw(kw, lang):
+    """True if the keyword is romanized Hindi/Urdu or has non-English letters on the English blog."""
+    if lang != "en":
+        return False
+    if set(re.findall(r"[a-z]+", kw.lower())) & HINGLISH:
+        return True
+    return bool(re.search(r"[^\x00-\x7F]", kw))
+
 def jacc(a, b):
     a, b = set(a), set(b)
     return len(a & b) / max(1, len(a | b))
@@ -762,7 +774,6 @@ TITLE: <title>
 ICON: <exactly one of: phone, wifi, battery, storage, shield, chat, bell, apps, sync, update, camera, sound>
 LABEL: <2-5 words in the article language naming the problem, for an illustration banner>
 STEPS: <3-5 very short labels (1-4 words each, article language) of the fix path in order, separated by |>
-IMAGE: <one English sentence describing a clear illustration of this problem or its fix: a smartphone plus a few simple objects; no text, letters, logos or brand names>
 ---BODY---
 <html>"""
 
@@ -848,7 +859,7 @@ def write_article(lang, cat, kw, related, context=""):
         mm = re.search(rf"^{name}:[ \t]*(.+)$", head, re.M)
         return mm.group(1).strip() if mm else ""
     steps = [x.strip(" -•*") for x in tag("STEPS").split("|") if x.strip(" -•*")][:5]
-    return {"title": title, "body": body, "conf": conf, "icon": tag("ICON").lower(), "label": tag("LABEL"), "steps": steps, "image_prompt": tag("IMAGE")}
+    return {"title": title, "body": body, "conf": conf, "icon": tag("ICON").lower(), "label": tag("LABEL"), "steps": steps}
 
 def related_block(lang, st, cat, kw):
     n = SET["related_links"]
@@ -904,87 +915,12 @@ def flow_html(lang, steps):
     return (f'<div style="margin:0 0 22px"><div style="font-size:14px;font-weight:700;margin:0 0 8px;opacity:.75">{html.escape(c["flow"])}</div>'
             f'<div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px">{sep.join(chips)}</div></div>')
 
-# ---------------------------------------------------------------- article image (free AI illustration, hosted in this public repo via jsDelivr)
-IMG_STYLE = ("flat vector illustration, minimal clean modern style, soft teal and warm yellow color palette, plain light background, "
-             "wide composition with the subject centered and empty margins on both sides, no text, no letters, no logos, no watermark")
-
-def _cf_image(prompt):
-    acc, tok = os.getenv("CF_ACCOUNT_ID"), os.getenv("CF_API_TOKEN")
-    if not (acc and tok):
-        return None
-    r = http().post(f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/@cf/black-forest-labs/flux-1-schnell",
-                    headers={"Authorization": "Bearer " + tok}, json={"prompt": prompt, "steps": 6}, timeout=120)
-    if not r.ok:
-        print("cloudflare image failed:", r.status_code, r.text[:160])
-        return None
-    img = (r.json().get("result") or {}).get("image")
-    return base64.b64decode(img) if img else None
-
-def _pollinations_image(prompt):
-    r = http().get("https://image.pollinations.ai/prompt/" + quote(prompt), timeout=120,
-                   params={"width": 1280, "height": 720, "model": "flux", "nologo": "true"})
-    ok = r.status_code == 200 and str(r.headers.get("content-type", "")).startswith("image") and len(r.content) > 20000
-    if not ok:
-        print("pollinations image failed:", r.status_code)
-    return r.content if ok else None
-
-def _fit_jpeg(raw):
-    """Crop/resize to 1200x630 (good for thumbnails and social cards) when Pillow is available."""
-    try:
-        from PIL import Image
-        im = Image.open(io.BytesIO(raw)).convert("RGB")
-        w, h = im.size
-        th = int(w * 630 / 1200)
-        if th <= h:
-            top = (h - th) // 2
-            im = im.crop((0, top, w, top + th))
-        im = im.resize((1200, 630))
-        out = io.BytesIO()
-        im.save(out, "JPEG", quality=82, optimize=True)
-        return out.getvalue()
-    except Exception as e:
-        print("image kept as is (no Pillow or resize failed):", str(e)[:80])
-        return raw
-
-def make_image(lang, art):
-    """Generate, store in images/ and push, so the post can point at a live public URL. Returns the URL or None."""
-    prompt = (art.get("image_prompt") or "").strip()
-    repo, branch = os.getenv("GITHUB_REPOSITORY"), os.getenv("GITHUB_REF_NAME") or "main"
-    if not (SET["images"] and prompt and repo):
-        return None
-    try:
-        full = f"{prompt}. {IMG_STYLE}"
-        if not (os.getenv("CF_ACCOUNT_ID") and os.getenv("CF_API_TOKEN")) and not SET["pollinations"]:
-            print("no image provider: add CF_ACCOUNT_ID and CF_API_TOKEN secrets (Cloudflare Workers AI, free, no watermark); using the icon banner")
-            return None
-        raw = _cf_image(full) or (_pollinations_image(full) if SET["pollinations"] else None)
-        if not raw:
-            return None
-        data = _fit_jpeg(raw)
-        rel = f"images/{lang}/{dt.date.today().isoformat()}-{hashlib.md5(art['title'].encode()).hexdigest()[:10]}.jpg"
-        (ROOT / rel).parent.mkdir(parents=True, exist_ok=True)
-        (ROOT / rel).write_bytes(data)
-        def git(*a):
-            subprocess.run(["git", *a], check=True, capture_output=True, text=True, cwd=ROOT)
-        git("config", "user.name", "blog-bot"); git("config", "user.email", "blog-bot@users.noreply.github.com")
-        git("add", "images", "data"); git("commit", "-m", "image")
-        git("pull", "--rebase", "--autostash"); git("push")
-        print("image pushed:", rel)
-        return f"https://cdn.jsdelivr.net/gh/{repo}@{branch}/{rel}"
-    except Exception as e:
-        print("image skipped:", str(e)[:200])
-        return None
-
-def image_html(art):
-    return (f'<div style="margin:0 0 18px"><img src="{html.escape(art["image_url"], quote=True)}" alt="{html.escape(art["title"], quote=True)}" '
-            f'width="1200" height="630" style="width:100%;height:auto;border-radius:12px;display:block"></div>')
-
 def finish(lang, art, st):
     c = CFG["blogs"][lang]
     d = dt.date.today()
     flow = flow_html(lang, art.get("steps", []))
     # banner + lead are the homepage card; the jump break hides the rest there
-    body = (image_html(art) if art.get("image_url") else hero_html(lang, art)) + re.sub(r"(</p>)", lambda m: m.group(1) + "\n<!--more-->\n" + flow, art["body"], count=1)
+    body = hero_html(lang, art) + re.sub(r"(</p>)", lambda m: m.group(1) + "\n<!--more-->\n" + flow, art["body"], count=1)
     body += related_block(lang, st, art["cat"], art["kw"])
     body += f'\n<p class="updated">{c["updated"]}: {MONTHS[lang][d.month - 1]} {d.year}</p>'
     return body
@@ -1053,6 +989,9 @@ def run_post(lang):
             (cat, kw), context = pick_topic(lang, st), ""
         if not kw:
             continue
+        if bad_kw(kw, lang):
+            print(f"[{lang}] keyword rejected (not clean English): {kw}")
+            continue
         related = [x for x in suggestions(kw, c["hl"], random.choice(c["gl"])) if x.lower() != kw.lower()][:8]
         a = write_article(lang, cat, kw, related, context)
         if not a:
@@ -1068,7 +1007,6 @@ def run_post(lang):
         break
     if not art:
         raise RuntimeError("no article passed the checks after all attempts (see the lines above for why)")
-    art["image_url"] = make_image(lang, art)
     as_draft = SET["draft"] or art["conf"] < SET["min_conf"]
     if as_draft and not SET["draft"]:
         print(f"[{lang}] reviewer confidence {art['conf']}/10 is below {SET['min_conf']}: saved as a draft for you to check")
@@ -1079,7 +1017,223 @@ def run_post(lang):
     print(f"[{lang}] {'drafted' if as_draft else 'published'}: {art['title']} -> {res.get('url')}")
     if not as_draft and os.getenv(c["site_env"]):
         submit_sitemap(os.environ[c["site_env"]])
+    if not as_draft and os.getenv("G_SA_JSON"):
+        try:
+            run_index([lang], inspect=False)   # ask Google to index the new post right away
+        except Exception as e:
+            print(f"[{lang}] indexing request failed (ignored): {str(e)[:150]}")
     return "DRAFT (low confidence, check Drafts in Blogger)" if as_draft else "published"
+
+# ---------------------------------------------------------------- indexing
+IDX = {
+    "per_blog": int(E("INDEX_PER_BLOG", 10)),    # max indexing requests per blog per day
+    "total": int(E("INDEX_TOTAL", 20)),           # max per day across all blogs (10 = split 5/5, spare goes to the other blog)
+    "retry_days": int(E("INDEX_RETRY_DAYS", 3)),  # wait before asking again for a page that is still not indexed
+    "max_tries": int(E("INDEX_MAX_TRIES", 4)),    # after this many requests we stop and flag the page (fix the content instead)
+    "inspect_max": int(E("INSPECT_MAX", 60)),     # pages to inspect per run
+    "fresh_cap": 100,                             # new posts may exceed the daily caps up to this many per day
+}
+
+WHY = [
+    ("unknown to google", "جوجل ما اكتشفه بعد"),
+    ("discovered - currently not indexed", "جوجل اكتشفه لكن ما زحف عليه بعد (انتظار)"),
+    ("crawled - currently not indexed", "جوجل زحف عليه ورفض فهرسته: غالبا المحتوى ضعيف او يشبه غيره، حسّنه"),
+    ("duplicate", "جوجل يعتبره مكرر لصفحة ثانية"),
+    ("alternate page", "نسخة بديلة لصفحة اخرى (عادي)"),
+    ("noindex", "عليه وسم noindex يمنع الفهرسة"),
+    ("robots", "ملف robots يمنع الزحف"),
+    ("soft 404", "جوجل يعتبره صفحة فارغة (Soft 404)"),
+    ("not found", "الصفحة غير موجودة (404)"),
+    ("redirect", "الصفحة تحوّل لرابط ثاني"),
+]
+
+def why(cov):
+    c = (cov or "").lower()
+    for k, v in WHY:
+        if k in c:
+            return v
+    return cov or "غير معروف"
+
+class Stop(Exception):
+    pass
+
+def load_ix(lang):
+    p = DATA / f"index_{lang}.json"
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
+
+def save_ix(lang, ix):
+    DATA.mkdir(exist_ok=True)
+    (DATA / f"index_{lang}.json").write_text(json.dumps(ix, ensure_ascii=False, indent=1), encoding="utf-8")
+
+def clean_url(u):
+    u = u.strip().split("#")[0].split("?")[0]
+    return "https://" + u[7:] if u.startswith("http://") else u
+
+def sitemap_urls(site):
+    out = []
+    for path in ("sitemap.xml", "sitemap-pages.xml"):
+        try:
+            r = http().get(site + path, timeout=30, headers={"User-Agent": "Mozilla/5.0"})
+            if not r.ok:
+                continue
+            root = ET.fromstring(r.content)
+            for e in root.iter():
+                if e.tag.split("}")[-1] == "loc" and e.text and "sitemap" not in e.text.rsplit("/", 1)[-1]:
+                    out.append(e.text.strip())
+        except Exception as e:
+            print(f"sitemap read failed ({path}):", str(e)[:100])
+    return out
+
+def collect_urls(lang, site, st):
+    """Every live post and page: from the blog's own sitemaps plus the bot's state."""
+    host = site.split("//")[1].split("/")[0]
+    found = sitemap_urls(site)
+    found += [p["url"] for p in st["posts"] if p.get("url") and not p.get("draft")]
+    found += [u for u in st.get("pages", {}).values() if u]
+    seen, out = set(), []
+    for u in map(clean_url, found):
+        if host in u and u.rstrip("/") != site.rstrip("/") and u not in seen:
+            seen.add(u)
+            out.append(u)
+    return out
+
+def inspect_url(site, url):
+    """Official URL Inspection API: tells whether Google indexed the page, and why not."""
+    r = http().post("https://searchconsole.googleapis.com/v1/urlInspection/index:inspect",
+                    headers=auth(), timeout=60, json={"inspectionUrl": url, "siteUrl": site})
+    if r.status_code in (403, 404):
+        raise Stop(f"Search Console refused ({r.status_code}). Is {site} added there with the same Google account? {r.text[:150]}")
+    if r.status_code == 429:
+        raise Stop("URL Inspection daily quota reached")
+    r.raise_for_status()
+    return r.json().get("inspectionResult", {}).get("indexStatusResult", {})
+
+def sa_token():
+    raw = os.getenv("G_SA_JSON", "").strip()
+    if not raw:
+        return None
+    try:
+        info = json.loads(raw)
+    except ValueError:
+        info = json.loads(base64.b64decode(raw))
+    from google.oauth2 import service_account
+    from google.auth.transport.requests import Request
+    creds = service_account.Credentials.from_service_account_info(info, scopes=["https://www.googleapis.com/auth/indexing"])
+    creds.refresh(Request())
+    return creds.token
+
+def request_indexing(url, tok):
+    r = http().post("https://indexing.googleapis.com/v3/urlNotifications:publish", timeout=30,
+                    headers={"Authorization": "Bearer " + tok}, json={"url": url, "type": "URL_UPDATED"})
+    return r.status_code, ("" if r.ok else r.text[:200])
+
+def eligible(v, today):
+    if v["status"] == "indexed":
+        return False
+    reqs = v["requests"]
+    if not reqs:
+        return True
+    if len(reqs) >= IDX["max_tries"]:
+        return False
+    return (dt.date.fromisoformat(today) - dt.date.fromisoformat(reqs[-1])).days >= IDX["retry_days"]
+
+def run_index(langs, inspect=True):
+    today = dt.date.today().isoformat()
+    sites, ixs = {}, {}
+    # ---- 1) collect pages and check which ones Google already indexed
+    for lg in langs:
+        env = CFG["blogs"][lg]["site_env"]
+        site = os.getenv(env, "").strip()
+        if not site:
+            print(f"[{lg}] {env} not set, skipping")
+            continue
+        site = clean_url(site if site.startswith("http") else "https://" + site).rstrip("/") + "/"
+        st = load(lg)
+        ix = load_ix(lg)
+        existed = ix is not None
+        ix = ix or {"urls": {}, "day": {}}
+        if ix["day"].get("date") != today:
+            ix["day"] = {"date": today, "n": 0}
+        for u in collect_urls(lg, site, st):
+            ix["urls"].setdefault(u, {"status": "pending", "requests": [], "first_seen": today, "fresh": existed})
+        if inspect:
+            todo = [u for u, v in ix["urls"].items() if v["status"] != "indexed"][:IDX["inspect_max"]]
+            try:
+                for u in todo:
+                    res = inspect_url(site, u)
+                    cov = res.get("coverageState", "")
+                    ok = res.get("verdict") == "PASS" or cov.lower().startswith(("submitted and indexed", "indexed"))
+                    ix["urls"][u].update(status="indexed" if ok else "pending", coverage=cov, checked=today,
+                                         crawl=res.get("lastCrawlTime", "")[:10], fetch=res.get("pageFetchState", ""))
+                    time.sleep(0.5)
+            except Stop as e:
+                print(f"[{lg}] inspection stopped: {e}")
+        save_ix(lg, ix)
+        sites[lg], ixs[lg] = site, ix
+    if not ixs:
+        return
+    # ---- 2) ask Google to index what is still missing (shared daily budget, round robin between blogs)
+    tok = None
+    try:
+        tok = sa_token()
+    except Exception as e:
+        print("service account login failed:", str(e)[:200])
+    if not tok:
+        print("indexing requests skipped: set the G_SA_JSON secret (Google service account, Owner in Search Console)")
+    else:
+        queues = {}
+        for lg, ix in ixs.items():
+            q = [u for u, v in ix["urls"].items() if eligible(v, today)]
+            fresh = lambda u: ix["urls"][u].get("fresh") and ix["urls"][u]["first_seen"] == today
+            q.sort(key=lambda u: 0 if fresh(u) else 1 if not ix["urls"][u]["requests"] else 2)
+            queues[lg] = q
+        total_used = sum(ix["day"]["n"] for ix in ixs.values())
+        stop = False
+        while not stop and any(queues.values()):
+            for lg, q in queues.items():
+                if not q:
+                    continue
+                ix = ixs[lg]
+                u = q[0]
+                v = ix["urls"][u]
+                fresh = v.get("fresh") and v["first_seen"] == today
+                within = ix["day"]["n"] < IDX["per_blog"] and total_used < IDX["total"]
+                if not (within or (fresh and total_used < IDX["fresh_cap"])):
+                    q.clear()
+                    continue
+                q.pop(0)
+                code, msg = request_indexing(u, tok)
+                if code == 200:
+                    v["requests"].append(today)
+                    ix["day"]["n"] += 1
+                    total_used += 1
+                    print(f"[{lg}] indexing requested: {u}")
+                elif code in (403, 429):
+                    print(f"[{lg}] indexing API refused ({code}): {msg} -> add the service account as Owner in Search Console and enable the Web Search Indexing API; 429 means today's quota is used")
+                    stop = True
+                    break
+                else:
+                    print(f"[{lg}] indexing request failed ({code}): {u} {msg}")
+                time.sleep(1)
+        for lg, ix in ixs.items():
+            save_ix(lg, ix)
+    # ---- 3) report: what is indexed, and the reason for each page that is not
+    if inspect:
+        lines = [f"# Index report {today}", ""]
+        for lg, ix in ixs.items():
+            urls = ix["urls"]
+            bad = [u for u, v in urls.items() if v["status"] != "indexed"]
+            lines.append(f"## {lg}: {len(urls) - len(bad)}/{len(urls)} indexed")
+            for u in bad:
+                v = urls[u]
+                tries = len(v["requests"])
+                flag = " | stopped re-requesting: fix the content" if tries >= IDX["max_tries"] else ""
+                lines.append(f"- {u}\n  - {why(v.get('coverage'))} | requests: {tries} | last check: {v.get('checked', '-')}{flag}")
+            lines.append("")
+        text = "\n".join(lines)
+        print(text)
+        DATA.mkdir(exist_ok=True)
+        (DATA / "index_report.md").write_text(text, encoding="utf-8")
 
 # ---------------------------------------------------------------- setup / theme
 def whoami(bid):
@@ -1154,6 +1308,9 @@ if __name__ == "__main__":
         cmd_token()
         sys.exit(0)
     langs = [sys.argv[2]] if len(sys.argv) > 2 else list(CFG["blogs"])
+    if cmd == "index":
+        run_index(langs)
+        sys.exit(0)
     failed, results = False, {}
     for lg in langs:
         try:
