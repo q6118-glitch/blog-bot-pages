@@ -122,7 +122,9 @@
   },
   "https://hallaha2.blogspot.com/2026/12/whatsapp-ma-dp-photo.html": {
    "status": "pending",
-   "requests": [],
+   "requests": [
+    "2026-12-07"
+   ],
    "first_seen": "2026-12-06",
    "fresh": false,
    "coverage": "Discovered - currently not indexed",
@@ -132,7 +134,9 @@
   },
   "https://hallaha2.blogspot.com/2026/12/blog-post.html": {
    "status": "pending",
-   "requests": [],
+   "requests": [
+    "2026-12-07"
+   ],
    "first_seen": "2026-12-06",
    "fresh": false,
    "coverage": "Discovered - currently not indexed",
@@ -142,7 +146,9 @@
   },
   "https://hallaha2.blogspot.com/2026/11/googletwostepverificationguide.html": {
    "status": "pending",
-   "requests": [],
+   "requests": [
+    "2026-12-07"
+   ],
    "first_seen": "2026-12-06",
    "fresh": false,
    "coverage": "Discovered - currently not indexed",
@@ -152,7 +158,9 @@
   },
   "https://hallaha2.blogspot.com/2026/11/blog-post_30.html": {
    "status": "pending",
-   "requests": [],
+   "requests": [
+    "2026-12-07"
+   ],
    "first_seen": "2026-12-06",
    "fresh": false,
    "coverage": "Discovered - currently not indexed",
@@ -162,7 +170,9 @@
   },
   "https://hallaha2.blogspot.com/2026/11/blog-post_982.html": {
    "status": "pending",
-   "requests": [],
+   "requests": [
+    "2026-12-07"
+   ],
    "first_seen": "2026-12-06",
    "fresh": false,
    "coverage": "URL is unknown to Google",
@@ -172,7 +182,9 @@
   },
   "https://hallaha2.blogspot.com/2026/11/blog-post_789.html": {
    "status": "pending",
-   "requests": [],
+   "requests": [
+    "2026-12-07"
+   ],
    "first_seen": "2026-12-06",
    "fresh": false,
    "coverage": "Discovered - currently not indexed",
@@ -182,7 +194,9 @@
   },
   "https://hallaha2.blogspot.com/2026/11/blog-post_507.html": {
    "status": "pending",
-   "requests": [],
+   "requests": [
+    "2026-12-07"
+   ],
    "first_seen": "2026-12-06",
    "fresh": false,
    "coverage": "Discovered - currently not indexed",
@@ -192,7 +206,9 @@
   },
   "https://hallaha2.blogspot.com/2026/11/blog-post_29.html": {
    "status": "pending",
-   "requests": [],
+   "requests": [
+    "2026-12-07"
+   ],
    "first_seen": "2026-12-06",
    "fresh": false,
    "coverage": "Discovered - currently not indexed",
@@ -202,7 +218,9 @@
   },
   "https://hallaha2.blogspot.com/2026/11/6.html": {
    "status": "pending",
-   "requests": [],
+   "requests": [
+    "2026-12-07"
+   ],
    "first_seen": "2026-12-06",
    "fresh": false,
    "coverage": "Discovered - currently not indexed",
@@ -349,10 +367,18 @@
    "checked": "2026-12-06",
    "crawl": "",
    "fetch": "PAGE_FETCH_STATE_UNSPECIFIED"
+  },
+  "https://hallaha2.blogspot.com/2026/12/blog-post_158.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-07"
+   ],
+   "first_seen": "2026-12-07",
+   "fresh": true
   }
  },
  "day": {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "n": 10
  }
 }

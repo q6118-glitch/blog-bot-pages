@@ -172,7 +172,9 @@
   },
   "https://fixwise2.blogspot.com/2026/11/why-does-my-phone-lagging-causes-and.html": {
    "status": "pending",
-   "requests": [],
+   "requests": [
+    "2026-12-07"
+   ],
    "first_seen": "2026-12-06",
    "fresh": false,
    "coverage": "URL is unknown to Google",
@@ -192,7 +194,9 @@
   },
   "https://fixwise2.blogspot.com/2026/11/whatsapp-backup-kaise-band-kare-stop.html": {
    "status": "pending",
-   "requests": [],
+   "requests": [
+    "2026-12-07"
+   ],
    "first_seen": "2026-12-06",
    "fresh": false,
    "coverage": "Crawled - currently not indexed",
@@ -212,7 +216,9 @@
   },
   "https://fixwise2.blogspot.com/2026/11/iphone-keeps-dropping-calls-here-is-how.html": {
    "status": "pending",
-   "requests": [],
+   "requests": [
+    "2026-12-07"
+   ],
    "first_seen": "2026-12-06",
    "fresh": false,
    "coverage": "Discovered - currently not indexed",
@@ -232,7 +238,9 @@
   },
   "https://fixwise2.blogspot.com/2026/11/phone-not-charging-here-is-how-to-fix.html": {
    "status": "pending",
-   "requests": [],
+   "requests": [
+    "2026-12-07"
+   ],
    "first_seen": "2026-12-06",
    "fresh": false,
    "coverage": "Discovered - currently not indexed",
@@ -252,7 +260,9 @@
   },
   "https://fixwise2.blogspot.com/2026/11/phone-storage-full-but-i-have-icloud.html": {
    "status": "pending",
-   "requests": [],
+   "requests": [
+    "2026-12-07"
+   ],
    "first_seen": "2026-12-06",
    "fresh": false,
    "coverage": "Discovered - currently not indexed",
@@ -272,7 +282,9 @@
   },
   "https://fixwise2.blogspot.com/2026/11/hotspot-not-working-on-ps5-how-to-fix.html": {
    "status": "pending",
-   "requests": [],
+   "requests": [
+    "2026-12-07"
+   ],
    "first_seen": "2026-12-06",
    "fresh": false,
    "coverage": "Crawled - currently not indexed",
@@ -282,7 +294,9 @@
   },
   "https://fixwise2.blogspot.com/2026/11/hotspot-not-working-on-pc-step-by-step.html": {
    "status": "pending",
-   "requests": [],
+   "requests": [
+    "2026-12-07"
+   ],
    "first_seen": "2026-12-06",
    "fresh": false,
    "coverage": "Redirect error",
@@ -302,7 +316,9 @@
   },
   "https://fixwise2.blogspot.com/2026/11/telegram-not-official-account-meaning.html": {
    "status": "pending",
-   "requests": [],
+   "requests": [
+    "2026-12-07"
+   ],
    "first_seen": "2026-12-06",
    "fresh": false,
    "coverage": "Redirect error",
@@ -312,7 +328,9 @@
   },
   "https://fixwise2.blogspot.com/2026/11/phone-hacked-notification-real-threat.html": {
    "status": "pending",
-   "requests": [],
+   "requests": [
+    "2026-12-07"
+   ],
    "first_seen": "2026-12-06",
    "fresh": false,
    "coverage": "Discovered - currently not indexed",
@@ -419,10 +437,18 @@
    "checked": "2026-12-06",
    "crawl": "",
    "fetch": "PAGE_FETCH_STATE_UNSPECIFIED"
+  },
+  "https://fixwise2.blogspot.com/2026/12/worth-wr-error-fix-troubleshooting-guide.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-07"
+   ],
+   "first_seen": "2026-12-07",
+   "fresh": true
   }
  },
  "day": {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "n": 10
  }
 }
