@@ -340,7 +340,9 @@
   },
   "https://fixwise2.blogspot.com/2026/11/android-not-auto-rotating-fix-screen.html": {
    "status": "pending",
-   "requests": [],
+   "requests": [
+    "2026-12-08"
+   ],
    "first_seen": "2026-12-06",
    "fresh": false,
    "coverage": "Redirect error",
@@ -350,7 +352,9 @@
   },
   "https://fixwise2.blogspot.com/2026/11/phone-slow-after-update-why-it-happens.html": {
    "status": "pending",
-   "requests": [],
+   "requests": [
+    "2026-12-08"
+   ],
    "first_seen": "2026-12-06",
    "fresh": false,
    "coverage": "Discovered - currently not indexed",
@@ -360,7 +364,9 @@
   },
   "https://fixwise2.blogspot.com/2026/11/whatsapp-notification-sound-change.html": {
    "status": "pending",
-   "requests": [],
+   "requests": [
+    "2026-12-08"
+   ],
    "first_seen": "2026-12-06",
    "fresh": false,
    "coverage": "Redirect error",
@@ -370,7 +376,9 @@
   },
   "https://fixwise2.blogspot.com/2026/11/iphone-keeps-turning-off-fix-random.html": {
    "status": "pending",
-   "requests": [],
+   "requests": [
+    "2026-12-08"
+   ],
    "first_seen": "2026-12-06",
    "fresh": false,
    "coverage": "Discovered - currently not indexed",
@@ -380,7 +388,9 @@
   },
   "https://fixwise2.blogspot.com/p/editorial-policy.html": {
    "status": "pending",
-   "requests": [],
+   "requests": [
+    "2026-12-08"
+   ],
    "first_seen": "2026-12-06",
    "fresh": false,
    "coverage": "URL is unknown to Google",
@@ -390,7 +400,9 @@
   },
   "https://fixwise2.blogspot.com/p/disclaimer.html": {
    "status": "pending",
-   "requests": [],
+   "requests": [
+    "2026-12-08"
+   ],
    "first_seen": "2026-12-06",
    "fresh": false,
    "coverage": "URL is unknown to Google",
@@ -400,7 +412,9 @@
   },
   "https://fixwise2.blogspot.com/p/terms-of-use.html": {
    "status": "pending",
-   "requests": [],
+   "requests": [
+    "2026-12-08"
+   ],
    "first_seen": "2026-12-06",
    "fresh": false,
    "coverage": "URL is unknown to Google",
@@ -410,7 +424,9 @@
   },
   "https://fixwise2.blogspot.com/p/privacy-policy.html": {
    "status": "pending",
-   "requests": [],
+   "requests": [
+    "2026-12-08"
+   ],
    "first_seen": "2026-12-06",
    "fresh": false,
    "coverage": "URL is unknown to Google",
@@ -420,7 +436,9 @@
   },
   "https://fixwise2.blogspot.com/p/contact.html": {
    "status": "pending",
-   "requests": [],
+   "requests": [
+    "2026-12-08"
+   ],
    "first_seen": "2026-12-06",
    "fresh": false,
    "coverage": "URL is unknown to Google",
@@ -453,10 +471,18 @@
    ],
    "first_seen": "2026-12-07",
    "fresh": true
+  },
+  "https://fixwise2.blogspot.com/2026/12/tiktok-notification-sound-customize.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-08"
+   ],
+   "first_seen": "2026-12-08",
+   "fresh": true
   }
  },
  "day": {
-  "date": "2026-12-07",
-  "n": 11
+  "date": "2026-12-08",
+  "n": 10
  }
 }
