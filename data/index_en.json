@@ -479,10 +479,18 @@
    ],
    "first_seen": "2026-12-08",
    "fresh": true
+  },
+  "https://fixwise2.blogspot.com/2026/12/hotspot-not-working-on-iphone-heres-fix.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-08"
+   ],
+   "first_seen": "2026-12-08",
+   "fresh": true
   }
  },
  "day": {
   "date": "2026-12-08",
-  "n": 10
+  "n": 11
  }
 }
