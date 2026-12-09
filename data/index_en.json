@@ -3,7 +3,8 @@
   "https://fixwise2.blogspot.com/2026/12/phone-hacked-code-how-to-check-clear.html": {
    "status": "pending",
    "requests": [
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-09"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -15,7 +16,8 @@
   "https://fixwise2.blogspot.com/2026/12/iphone-wont-recognize-my-face-quick.html": {
    "status": "pending",
    "requests": [
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-09"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -27,7 +29,8 @@
   "https://fixwise2.blogspot.com/2026/12/whatsapp-not-playing-sound-quick-fixes.html": {
    "status": "pending",
    "requests": [
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-09"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -39,7 +42,8 @@
   "https://fixwise2.blogspot.com/2026/12/privacy-settings-on-phone-iphone-secure.html": {
    "status": "pending",
    "requests": [
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-09"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -51,7 +55,8 @@
   "https://fixwise2.blogspot.com/2026/12/phone-wi-fi-not-working-but-laptop-is.html": {
    "status": "pending",
    "requests": [
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-09"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -63,7 +68,8 @@
   "https://fixwise2.blogspot.com/2026/12/iphone-battery-replacement-cost.html": {
    "status": "pending",
    "requests": [
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-09"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -85,7 +91,8 @@
   "https://fixwise2.blogspot.com/2026/12/fix-snapchat-notification-settings-not.html": {
    "status": "pending",
    "requests": [
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-09"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -97,7 +104,8 @@
   "https://fixwise2.blogspot.com/2026/12/phone-lagging-and-heating-up-causes-and.html": {
    "status": "pending",
    "requests": [
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-09"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -448,7 +456,9 @@
   },
   "https://fixwise2.blogspot.com/p/about.html": {
    "status": "pending",
-   "requests": [],
+   "requests": [
+    "2026-12-09"
+   ],
    "first_seen": "2026-12-06",
    "fresh": false,
    "coverage": "URL is unknown to Google",
@@ -487,10 +497,18 @@
    ],
    "first_seen": "2026-12-08",
    "fresh": true
+  },
+  "https://fixwise2.blogspot.com/2026/12/iphone-not-showing-up-in-itunes-how-to.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-09"
+   ],
+   "first_seen": "2026-12-09",
+   "fresh": true
   }
  },
  "day": {
-  "date": "2026-12-08",
-  "n": 11
+  "date": "2026-12-09",
+  "n": 10
  }
 }
