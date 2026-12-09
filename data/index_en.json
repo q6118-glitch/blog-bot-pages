@@ -505,10 +505,18 @@
    ],
    "first_seen": "2026-12-09",
    "fresh": true
+  },
+  "https://fixwise2.blogspot.com/2026/12/phone-not-charging-but-plugged-in-fix.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-09"
+   ],
+   "first_seen": "2026-12-09",
+   "fresh": true
   }
  },
  "day": {
   "date": "2026-12-09",
-  "n": 10
+  "n": 11
  }
 }
