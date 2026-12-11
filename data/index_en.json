@@ -127,7 +127,8 @@
   "https://fixwise2.blogspot.com/2026/12/tiktok-notifications-not-working.html": {
    "status": "pending",
    "requests": [
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-11"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -169,7 +170,8 @@
   "https://fixwise2.blogspot.com/2026/11/iphone-battery-logo-meaning-colors-and.html": {
    "status": "pending",
    "requests": [
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-11"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -181,7 +183,8 @@
   "https://fixwise2.blogspot.com/2026/11/why-does-my-phone-lagging-causes-and.html": {
    "status": "pending",
    "requests": [
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-11"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -203,7 +206,8 @@
   "https://fixwise2.blogspot.com/2026/11/whatsapp-backup-kaise-band-kare-stop.html": {
    "status": "pending",
    "requests": [
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-11"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -225,7 +229,8 @@
   "https://fixwise2.blogspot.com/2026/11/iphone-keeps-dropping-calls-here-is-how.html": {
    "status": "pending",
    "requests": [
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-11"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -247,7 +252,8 @@
   "https://fixwise2.blogspot.com/2026/11/phone-not-charging-here-is-how-to-fix.html": {
    "status": "pending",
    "requests": [
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-11"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -269,7 +275,8 @@
   "https://fixwise2.blogspot.com/2026/11/phone-storage-full-but-i-have-icloud.html": {
    "status": "pending",
    "requests": [
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-11"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -291,7 +298,8 @@
   "https://fixwise2.blogspot.com/2026/11/hotspot-not-working-on-ps5-how-to-fix.html": {
    "status": "pending",
    "requests": [
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-11"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -303,7 +311,8 @@
   "https://fixwise2.blogspot.com/2026/11/hotspot-not-working-on-pc-step-by-step.html": {
    "status": "pending",
    "requests": [
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-11"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -513,10 +522,18 @@
    ],
    "first_seen": "2026-12-09",
    "fresh": true
+  },
+  "https://fixwise2.blogspot.com/2026/12/phone-storage-full-how-to-clear-space.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-11"
+   ],
+   "first_seen": "2026-12-11",
+   "fresh": true
   }
  },
  "day": {
-  "date": "2026-12-09",
-  "n": 11
+  "date": "2026-12-11",
+  "n": 10
  }
 }
