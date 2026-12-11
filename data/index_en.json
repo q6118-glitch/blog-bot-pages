@@ -530,10 +530,18 @@
    ],
    "first_seen": "2026-12-11",
    "fresh": true
+  },
+  "https://fixwise2.blogspot.com/2026/12/iphone-not-turning-on-here-is-how-to.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-11"
+   ],
+   "first_seen": "2026-12-11",
+   "fresh": true
   }
  },
  "day": {
   "date": "2026-12-11",
-  "n": 10
+  "n": 11
  }
 }
