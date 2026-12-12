@@ -571,10 +571,18 @@
    ],
    "first_seen": "2026-12-12",
    "fresh": true
+  },
+  "https://fixwise2.blogspot.com/2026/12/bluetooth-wont-find-speaker-here-is-how.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-12"
+   ],
+   "first_seen": "2026-12-12",
+   "fresh": true
   }
  },
  "day": {
   "date": "2026-12-12",
-  "n": 11
+  "n": 12
  }
 }
