@@ -4,7 +4,8 @@
    "status": "pending",
    "requests": [
     "2026-12-06",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-12"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -17,7 +18,8 @@
    "status": "pending",
    "requests": [
     "2026-12-06",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-12"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -30,7 +32,8 @@
    "status": "pending",
    "requests": [
     "2026-12-06",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-12"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -43,7 +46,8 @@
    "status": "pending",
    "requests": [
     "2026-12-06",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-12"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -56,7 +60,8 @@
    "status": "pending",
    "requests": [
     "2026-12-06",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-12"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -69,7 +74,8 @@
    "status": "pending",
    "requests": [
     "2026-12-06",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-12"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -92,7 +98,8 @@
    "status": "pending",
    "requests": [
     "2026-12-06",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-12"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -105,7 +112,8 @@
    "status": "pending",
    "requests": [
     "2026-12-06",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-12"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -334,7 +342,8 @@
   "https://fixwise2.blogspot.com/2026/11/telegram-not-official-account-meaning.html": {
    "status": "pending",
    "requests": [
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-12"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -546,10 +555,18 @@
    ],
    "first_seen": "2026-12-11",
    "fresh": true
+  },
+  "https://fixwise2.blogspot.com/2026/12/remove-virus-app-from-android-free-step.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-12"
+   ],
+   "first_seen": "2026-12-12",
+   "fresh": true
   }
  },
  "day": {
-  "date": "2026-12-11",
-  "n": 12
+  "date": "2026-12-12",
+  "n": 10
  }
 }

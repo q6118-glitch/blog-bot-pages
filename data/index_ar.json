@@ -4,7 +4,8 @@
    "status": "pending",
    "requests": [
     "2026-12-06",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-12"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -17,7 +18,8 @@
    "status": "pending",
    "requests": [
     "2026-12-06",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-12"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -30,7 +32,8 @@
    "status": "pending",
    "requests": [
     "2026-12-06",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-12"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -43,7 +46,8 @@
    "status": "pending",
    "requests": [
     "2026-12-06",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-12"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -289,7 +293,8 @@
   "https://hallaha2.blogspot.com/2026/11/blog-post_22.html": {
    "status": "pending",
    "requests": [
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-12"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -301,7 +306,8 @@
   "https://hallaha2.blogspot.com/2026/11/blog-post_20.html": {
    "status": "pending",
    "requests": [
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-12"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -313,7 +319,8 @@
   "https://hallaha2.blogspot.com/2026/11/blog-post_277.html": {
    "status": "pending",
    "requests": [
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-12"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -325,7 +332,8 @@
   "https://hallaha2.blogspot.com/2026/11/blog-post_19.html": {
    "status": "pending",
    "requests": [
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-12"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -337,7 +345,8 @@
   "https://hallaha2.blogspot.com/2026/11/blog-post.html": {
    "status": "pending",
    "requests": [
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-12"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -489,10 +498,18 @@
    ],
    "first_seen": "2026-12-11",
    "fresh": true
+  },
+  "https://hallaha2.blogspot.com/2026/12/galaxy-a10s.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-12"
+   ],
+   "first_seen": "2026-12-12",
+   "fresh": true
   }
  },
  "day": {
-  "date": "2026-12-11",
-  "n": 11
+  "date": "2026-12-12",
+  "n": 10
  }
 }
