@@ -355,7 +355,8 @@
   "https://fixwise2.blogspot.com/2026/11/phone-hacked-notification-real-threat.html": {
    "status": "pending",
    "requests": [
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-13"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -367,7 +368,8 @@
   "https://fixwise2.blogspot.com/2026/11/android-not-auto-rotating-fix-screen.html": {
    "status": "pending",
    "requests": [
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-13"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -379,7 +381,8 @@
   "https://fixwise2.blogspot.com/2026/11/phone-slow-after-update-why-it-happens.html": {
    "status": "pending",
    "requests": [
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-13"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -391,7 +394,8 @@
   "https://fixwise2.blogspot.com/2026/11/whatsapp-notification-sound-change.html": {
    "status": "pending",
    "requests": [
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-13"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -403,7 +407,8 @@
   "https://fixwise2.blogspot.com/2026/11/iphone-keeps-turning-off-fix-random.html": {
    "status": "pending",
    "requests": [
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-13"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -415,7 +420,8 @@
   "https://fixwise2.blogspot.com/p/editorial-policy.html": {
    "status": "pending",
    "requests": [
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-13"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -427,7 +433,8 @@
   "https://fixwise2.blogspot.com/p/disclaimer.html": {
    "status": "pending",
    "requests": [
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-13"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -439,7 +446,8 @@
   "https://fixwise2.blogspot.com/p/terms-of-use.html": {
    "status": "pending",
    "requests": [
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-13"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -451,7 +459,8 @@
   "https://fixwise2.blogspot.com/p/privacy-policy.html": {
    "status": "pending",
    "requests": [
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-13"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -579,10 +588,18 @@
    ],
    "first_seen": "2026-12-12",
    "fresh": true
+  },
+  "https://fixwise2.blogspot.com/2026/12/phone-slow-after-one-ui-9-real-causes.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-13"
+   ],
+   "first_seen": "2026-12-13",
+   "fresh": true
   }
  },
  "day": {
-  "date": "2026-12-12",
-  "n": 12
+  "date": "2026-12-13",
+  "n": 10
  }
 }
