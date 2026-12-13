@@ -604,10 +604,18 @@
    ],
    "first_seen": "2026-12-13",
    "fresh": true
+  },
+  "https://fixwise2.blogspot.com/2026/12/fix-apple-watch-not-ringing-on-incoming.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-13"
+   ],
+   "first_seen": "2026-12-13",
+   "fresh": true
   }
  },
  "day": {
   "date": "2026-12-13",
-  "n": 11
+  "n": 12
  }
 }
