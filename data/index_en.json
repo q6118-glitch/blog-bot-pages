@@ -629,10 +629,18 @@
    ],
    "first_seen": "2026-12-14",
    "fresh": true
+  },
+  "https://fixwise2.blogspot.com/2026/12/fix-hotspot-not-working-on-nothing-phone.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-14"
+   ],
+   "first_seen": "2026-12-14",
+   "fresh": true
   }
  },
  "day": {
   "date": "2026-12-14",
-  "n": 10
+  "n": 11
  }
 }
