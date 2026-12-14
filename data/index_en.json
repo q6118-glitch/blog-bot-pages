@@ -136,7 +136,8 @@
    "status": "pending",
    "requests": [
     "2026-12-06",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-14"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -179,7 +180,8 @@
    "status": "pending",
    "requests": [
     "2026-12-06",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-14"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -192,7 +194,8 @@
    "status": "pending",
    "requests": [
     "2026-12-07",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-14"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -215,7 +218,8 @@
    "status": "pending",
    "requests": [
     "2026-12-07",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-14"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -238,7 +242,8 @@
    "status": "pending",
    "requests": [
     "2026-12-07",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-14"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -261,7 +266,8 @@
    "status": "pending",
    "requests": [
     "2026-12-07",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-14"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -284,7 +290,8 @@
    "status": "pending",
    "requests": [
     "2026-12-07",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-14"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -307,7 +314,8 @@
    "status": "pending",
    "requests": [
     "2026-12-07",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-14"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -320,7 +328,8 @@
    "status": "pending",
    "requests": [
     "2026-12-07",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-14"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -612,10 +621,18 @@
    ],
    "first_seen": "2026-12-13",
    "fresh": true
+  },
+  "https://fixwise2.blogspot.com/2026/12/virus-removal-android-apk-how-to-clean.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-14"
+   ],
+   "first_seen": "2026-12-14",
+   "fresh": true
   }
  },
  "day": {
-  "date": "2026-12-13",
-  "n": 12
+  "date": "2026-12-14",
+  "n": 10
  }
 }
