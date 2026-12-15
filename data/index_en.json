@@ -662,10 +662,18 @@
    ],
    "first_seen": "2026-12-15",
    "fresh": true
+  },
+  "https://fixwise2.blogspot.com/2026/12/iphone-not-entering-recovery-mode-here.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-15"
+   ],
+   "first_seen": "2026-12-15",
+   "fresh": true
   }
  },
  "day": {
   "date": "2026-12-15",
-  "n": 10
+  "n": 11
  }
 }
