@@ -374,7 +374,8 @@
    "status": "pending",
    "requests": [
     "2026-12-07",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -387,7 +388,8 @@
    "status": "pending",
    "requests": [
     "2026-12-08",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -400,7 +402,8 @@
    "status": "pending",
    "requests": [
     "2026-12-08",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -413,7 +416,8 @@
    "status": "pending",
    "requests": [
     "2026-12-08",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -426,7 +430,8 @@
    "status": "pending",
    "requests": [
     "2026-12-08",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -439,7 +444,8 @@
    "status": "pending",
    "requests": [
     "2026-12-08",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -452,7 +458,8 @@
    "status": "pending",
    "requests": [
     "2026-12-08",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -465,7 +472,8 @@
    "status": "pending",
    "requests": [
     "2026-12-08",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -478,7 +486,8 @@
    "status": "pending",
    "requests": [
     "2026-12-08",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -678,10 +687,18 @@
    ],
    "first_seen": "2026-12-15",
    "fresh": true
+  },
+  "https://fixwise2.blogspot.com/2026/12/phone-lagging-screen-fix-stutter-and.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-16"
+   ],
+   "first_seen": "2026-12-16",
+   "fresh": true
   }
  },
  "day": {
-  "date": "2026-12-15",
-  "n": 12
+  "date": "2026-12-16",
+  "n": 10
  }
 }
