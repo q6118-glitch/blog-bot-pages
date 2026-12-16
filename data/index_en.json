@@ -695,10 +695,18 @@
    ],
    "first_seen": "2026-12-16",
    "fresh": true
+  },
+  "https://fixwise2.blogspot.com/2026/12/google-play-store-not-downloading-apps.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-16"
+   ],
+   "first_seen": "2026-12-16",
+   "fresh": true
   }
  },
  "day": {
   "date": "2026-12-16",
-  "n": 10
+  "n": 11
  }
 }
