@@ -720,10 +720,18 @@
    ],
    "first_seen": "2026-12-17",
    "fresh": true
+  },
+  "https://fixwise2.blogspot.com/2026/12/phone-slow-after-screen-replacement.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-17"
+   ],
+   "first_seen": "2026-12-17",
+   "fresh": true
   }
  },
  "day": {
   "date": "2026-12-17",
-  "n": 10
+  "n": 11
  }
 }
