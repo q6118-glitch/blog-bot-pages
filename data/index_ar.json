@@ -680,10 +680,18 @@
    ],
    "first_seen": "2026-12-18",
    "fresh": true
+  },
+  "https://hallaha2.blogspot.com/2026/12/ios-15.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-18"
+   ],
+   "first_seen": "2026-12-18",
+   "fresh": true
   }
  },
  "day": {
   "date": "2026-12-18",
-  "n": 11
+  "n": 12
  }
 }
