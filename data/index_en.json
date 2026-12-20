@@ -787,10 +787,18 @@
    ],
    "first_seen": "2026-12-20",
    "fresh": true
+  },
+  "https://fixwise2.blogspot.com/2026/12/personal-hotspot-not-working-how-to-fix.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-20"
+   ],
+   "first_seen": "2026-12-20",
+   "fresh": true
   }
  },
  "day": {
   "date": "2026-12-20",
-  "n": 10
+  "n": 11
  }
 }
