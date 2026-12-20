@@ -598,7 +598,8 @@
   "https://fixwise2.blogspot.com/2026/12/phone-storage-full-how-to-clear-space.html": {
    "status": "pending",
    "requests": [
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-20"
    ],
    "first_seen": "2026-12-11",
    "fresh": true
@@ -606,7 +607,8 @@
   "https://fixwise2.blogspot.com/2026/12/iphone-not-turning-on-here-is-how-to.html": {
    "status": "pending",
    "requests": [
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-20"
    ],
    "first_seen": "2026-12-11",
    "fresh": true
@@ -614,7 +616,8 @@
   "https://fixwise2.blogspot.com/2026/12/android-not-receiving-texts-how-to-fix.html": {
    "status": "pending",
    "requests": [
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-20"
    ],
    "first_seen": "2026-12-11",
    "fresh": true
@@ -622,7 +625,8 @@
   "https://fixwise2.blogspot.com/2026/12/remove-virus-app-from-android-free-step.html": {
    "status": "pending",
    "requests": [
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-20"
    ],
    "first_seen": "2026-12-12",
    "fresh": true
@@ -630,7 +634,8 @@
   "https://fixwise2.blogspot.com/2026/12/phone-not-charging-on-wireless-charger.html": {
    "status": "pending",
    "requests": [
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-20"
    ],
    "first_seen": "2026-12-12",
    "fresh": true
@@ -638,7 +643,8 @@
   "https://fixwise2.blogspot.com/2026/12/bluetooth-wont-find-speaker-here-is-how.html": {
    "status": "pending",
    "requests": [
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-20"
    ],
    "first_seen": "2026-12-12",
    "fresh": true
@@ -646,7 +652,8 @@
   "https://fixwise2.blogspot.com/2026/12/phone-slow-after-one-ui-9-real-causes.html": {
    "status": "pending",
    "requests": [
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-20"
    ],
    "first_seen": "2026-12-13",
    "fresh": true
@@ -654,7 +661,8 @@
   "https://fixwise2.blogspot.com/2026/12/whatsapp-not-responding-fix-freezes-on.html": {
    "status": "pending",
    "requests": [
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-20"
    ],
    "first_seen": "2026-12-13",
    "fresh": true
@@ -662,7 +670,8 @@
   "https://fixwise2.blogspot.com/2026/12/fix-apple-watch-not-ringing-on-incoming.html": {
    "status": "pending",
    "requests": [
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-20"
    ],
    "first_seen": "2026-12-13",
    "fresh": true
@@ -770,10 +779,18 @@
    ],
    "first_seen": "2026-12-19",
    "fresh": true
+  },
+  "https://fixwise2.blogspot.com/2026/12/phone-not-charging-says-liquid-detected.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-20"
+   ],
+   "first_seen": "2026-12-20",
+   "fresh": true
   }
  },
  "day": {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "n": 10
  }
 }
