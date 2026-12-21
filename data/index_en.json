@@ -812,10 +812,18 @@
    ],
    "first_seen": "2026-12-21",
    "fresh": true
+  },
+  "https://fixwise2.blogspot.com/2026/12/ios-update-not-installing-here-is-how.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-21"
+   ],
+   "first_seen": "2026-12-21",
+   "fresh": true
   }
  },
  "day": {
   "date": "2026-12-21",
-  "n": 10
+  "n": 11
  }
 }
