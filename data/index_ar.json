@@ -409,7 +409,8 @@
    "status": "pending",
    "requests": [
     "2026-12-08",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-21"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -422,7 +423,8 @@
    "status": "pending",
    "requests": [
     "2026-12-09",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-21"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -435,7 +437,8 @@
    "status": "pending",
    "requests": [
     "2026-12-09",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-21"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -448,7 +451,8 @@
    "status": "pending",
    "requests": [
     "2026-12-09",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-21"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -630,7 +634,8 @@
   "https://hallaha2.blogspot.com/2026/12/blog-post_15.html": {
    "status": "pending",
    "requests": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-21"
    ],
    "first_seen": "2026-12-15",
    "fresh": true
@@ -638,7 +643,8 @@
   "https://hallaha2.blogspot.com/2026/12/17.html": {
    "status": "pending",
    "requests": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-21"
    ],
    "first_seen": "2026-12-15",
    "fresh": true
@@ -646,7 +652,8 @@
   "https://hallaha2.blogspot.com/2026/12/blog-post_142.html": {
    "status": "pending",
    "requests": [
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-21"
    ],
    "first_seen": "2026-12-16",
    "fresh": true
@@ -654,7 +661,8 @@
   "https://hallaha2.blogspot.com/2026/12/blog-post_16.html": {
    "status": "pending",
    "requests": [
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-21"
    ],
    "first_seen": "2026-12-16",
    "fresh": true
@@ -662,7 +670,8 @@
   "https://hallaha2.blogspot.com/2026/12/hotspot.html": {
    "status": "pending",
    "requests": [
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-21"
    ],
    "first_seen": "2026-12-17",
    "fresh": true
@@ -746,10 +755,18 @@
    ],
    "first_seen": "2026-12-20",
    "fresh": true
+  },
+  "https://hallaha2.blogspot.com/2026/12/blog-post_21.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-21"
+   ],
+   "first_seen": "2026-12-21",
+   "fresh": true
   }
  },
  "day": {
-  "date": "2026-12-20",
-  "n": 11
+  "date": "2026-12-21",
+  "n": 10
  }
 }

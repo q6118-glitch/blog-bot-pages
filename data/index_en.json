@@ -519,7 +519,8 @@
    "status": "pending",
    "requests": [
     "2026-12-08",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-21"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -532,7 +533,8 @@
    "status": "pending",
    "requests": [
     "2026-12-09",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-21"
    ],
    "first_seen": "2026-12-06",
    "fresh": false,
@@ -545,7 +547,8 @@
    "status": "pending",
    "requests": [
     "2026-12-07",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-21"
    ],
    "first_seen": "2026-12-07",
    "fresh": true
@@ -554,7 +557,8 @@
    "status": "pending",
    "requests": [
     "2026-12-07",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-21"
    ],
    "first_seen": "2026-12-07",
    "fresh": true
@@ -563,7 +567,8 @@
    "status": "pending",
    "requests": [
     "2026-12-08",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-21"
    ],
    "first_seen": "2026-12-08",
    "fresh": true
@@ -572,7 +577,8 @@
    "status": "pending",
    "requests": [
     "2026-12-08",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-21"
    ],
    "first_seen": "2026-12-08",
    "fresh": true
@@ -581,7 +587,8 @@
    "status": "pending",
    "requests": [
     "2026-12-09",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-21"
    ],
    "first_seen": "2026-12-09",
    "fresh": true
@@ -590,7 +597,8 @@
    "status": "pending",
    "requests": [
     "2026-12-09",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-21"
    ],
    "first_seen": "2026-12-09",
    "fresh": true
@@ -679,7 +687,8 @@
   "https://fixwise2.blogspot.com/2026/12/virus-removal-android-apk-how-to-clean.html": {
    "status": "pending",
    "requests": [
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-21"
    ],
    "first_seen": "2026-12-14",
    "fresh": true
@@ -795,10 +804,18 @@
    ],
    "first_seen": "2026-12-20",
    "fresh": true
+  },
+  "https://fixwise2.blogspot.com/2026/12/whatsapp-backup-stuck-how-to-fix-it.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-21"
+   ],
+   "first_seen": "2026-12-21",
+   "fresh": true
   }
  },
  "day": {
-  "date": "2026-12-20",
-  "n": 11
+  "date": "2026-12-21",
+  "n": 10
  }
 }
