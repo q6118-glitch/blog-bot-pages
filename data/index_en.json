@@ -696,7 +696,8 @@
   "https://fixwise2.blogspot.com/2026/12/fix-hotspot-not-working-on-nothing-phone.html": {
    "status": "pending",
    "requests": [
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-22"
    ],
    "first_seen": "2026-12-14",
    "fresh": true
@@ -704,7 +705,8 @@
   "https://fixwise2.blogspot.com/2026/12/whatsapp-images-keep-reappearing-how-to.html": {
    "status": "pending",
    "requests": [
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-22"
    ],
    "first_seen": "2026-12-14",
    "fresh": true
@@ -712,7 +714,8 @@
   "https://fixwise2.blogspot.com/2026/12/iphone-battery-optimization-how-it.html": {
    "status": "pending",
    "requests": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-22"
    ],
    "first_seen": "2026-12-15",
    "fresh": true
@@ -720,7 +723,8 @@
   "https://fixwise2.blogspot.com/2026/12/iphone-not-entering-recovery-mode-here.html": {
    "status": "pending",
    "requests": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-22"
    ],
    "first_seen": "2026-12-15",
    "fresh": true
@@ -728,7 +732,8 @@
   "https://fixwise2.blogspot.com/2026/12/tiktok-notification-icon-meaning-and.html": {
    "status": "pending",
    "requests": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-22"
    ],
    "first_seen": "2026-12-15",
    "fresh": true
@@ -736,7 +741,8 @@
   "https://fixwise2.blogspot.com/2026/12/phone-lagging-screen-fix-stutter-and.html": {
    "status": "pending",
    "requests": [
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-22"
    ],
    "first_seen": "2026-12-16",
    "fresh": true
@@ -744,7 +750,8 @@
   "https://fixwise2.blogspot.com/2026/12/google-play-store-not-downloading-apps.html": {
    "status": "pending",
    "requests": [
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-22"
    ],
    "first_seen": "2026-12-16",
    "fresh": true
@@ -752,7 +759,8 @@
   "https://fixwise2.blogspot.com/2026/12/android-notes-app-guide-best-free-apps.html": {
    "status": "pending",
    "requests": [
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-22"
    ],
    "first_seen": "2026-12-17",
    "fresh": true
@@ -760,7 +768,8 @@
   "https://fixwise2.blogspot.com/2026/12/phone-slow-after-screen-replacement.html": {
    "status": "pending",
    "requests": [
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-22"
    ],
    "first_seen": "2026-12-17",
    "fresh": true
@@ -820,10 +829,18 @@
    ],
    "first_seen": "2026-12-21",
    "fresh": true
+  },
+  "https://fixwise2.blogspot.com/2026/12/instagram-not-working-june-12-outage-vs.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-22"
+   ],
+   "first_seen": "2026-12-22",
+   "fresh": true
   }
  },
  "day": {
-  "date": "2026-12-21",
-  "n": 11
+  "date": "2026-12-22",
+  "n": 10
  }
 }
