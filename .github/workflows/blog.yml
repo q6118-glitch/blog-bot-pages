@@ -1,4 +1,3 @@
-# put this file at .github/workflows/blog.yml
 name: blog
 on:
   schedule:
@@ -18,7 +17,7 @@ concurrency: blog
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -50,8 +49,10 @@ jobs:
           G_SA_JSON: ${{ secrets.G_SA_JSON }}
           BLOG_ID_EN: ${{ secrets.BLOG_ID_EN }}
           BLOG_ID_AR: ${{ secrets.BLOG_ID_AR }}
+          BLOG_ID_FR: ${{ secrets.BLOG_ID_FR }}
           BLOG_URL_EN: ${{ secrets.BLOG_URL_EN }}
           BLOG_URL_AR: ${{ secrets.BLOG_URL_AR }}
+          BLOG_URL_FR: ${{ secrets.BLOG_URL_FR }}
           CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL }}
       - uses: actions/upload-artifact@v4
         if: github.event.inputs.command == 'setup' || github.event.inputs.command == 'theme'
