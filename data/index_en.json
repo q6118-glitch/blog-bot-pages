@@ -895,10 +895,18 @@
    ],
    "first_seen": "2026-12-24",
    "fresh": true
+  },
+  "https://fixwise2.blogspot.com/2026/12/phone-hacked-sim-card-signs-fixes-and.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-24"
+   ],
+   "first_seen": "2026-12-24",
+   "fresh": true
   }
  },
  "day": {
   "date": "2026-12-24",
-  "n": 10
+  "n": 11
  }
 }
