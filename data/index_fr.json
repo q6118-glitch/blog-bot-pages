@@ -2,13 +2,23 @@
  "urls": {
   "https://depannix.blogspot.com/2026/12/partage-de-connexion-je-ne-vois-pas-mon.html": {
    "status": "pending",
-   "requests": [],
+   "requests": [
+    "2026-12-24"
+   ],
    "first_seen": "2026-12-23",
    "fresh": false
+  },
+  "https://depannix.blogspot.com/2026/12/mise-jour-ios-18-guide-complet.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-24"
+   ],
+   "first_seen": "2026-12-24",
+   "fresh": true
   }
  },
  "day": {
-  "date": "2026-12-23",
-  "n": 0
+  "date": "2026-12-24",
+  "n": 2
  }
 }
