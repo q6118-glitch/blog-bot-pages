@@ -715,7 +715,8 @@
    "status": "pending",
    "requests": [
     "2026-12-14",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-25"
    ],
    "first_seen": "2026-12-14",
    "fresh": true
@@ -724,7 +725,8 @@
    "status": "pending",
    "requests": [
     "2026-12-14",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-25"
    ],
    "first_seen": "2026-12-14",
    "fresh": true
@@ -733,7 +735,8 @@
    "status": "pending",
    "requests": [
     "2026-12-15",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-25"
    ],
    "first_seen": "2026-12-15",
    "fresh": true
@@ -742,7 +745,8 @@
    "status": "pending",
    "requests": [
     "2026-12-15",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-25"
    ],
    "first_seen": "2026-12-15",
    "fresh": true
@@ -751,7 +755,8 @@
    "status": "pending",
    "requests": [
     "2026-12-15",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-25"
    ],
    "first_seen": "2026-12-15",
    "fresh": true
@@ -760,7 +765,8 @@
    "status": "pending",
    "requests": [
     "2026-12-16",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-25"
    ],
    "first_seen": "2026-12-16",
    "fresh": true
@@ -769,7 +775,8 @@
    "status": "pending",
    "requests": [
     "2026-12-16",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-25"
    ],
    "first_seen": "2026-12-16",
    "fresh": true
@@ -778,7 +785,8 @@
    "status": "pending",
    "requests": [
     "2026-12-17",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-25"
    ],
    "first_seen": "2026-12-17",
    "fresh": true
@@ -787,7 +795,8 @@
    "status": "pending",
    "requests": [
     "2026-12-17",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-25"
    ],
    "first_seen": "2026-12-17",
    "fresh": true
@@ -903,10 +912,18 @@
    ],
    "first_seen": "2026-12-24",
    "fresh": true
+  },
+  "https://fixwise2.blogspot.com/2026/12/what-is-draining-my-android-battery-fix.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-25"
+   ],
+   "first_seen": "2026-12-25",
+   "fresh": true
   }
  },
  "day": {
-  "date": "2026-12-24",
-  "n": 11
+  "date": "2026-12-25",
+  "n": 10
  }
 }

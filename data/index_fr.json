@@ -15,10 +15,18 @@
    ],
    "first_seen": "2026-12-24",
    "fresh": true
+  },
+  "https://depannix.blogspot.com/2026/12/telephone-qui-chauffe-et-se-decharge.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-25"
+   ],
+   "first_seen": "2026-12-25",
+   "fresh": true
   }
  },
  "day": {
-  "date": "2026-12-24",
-  "n": 2
+  "date": "2026-12-25",
+  "n": 1
  }
 }
