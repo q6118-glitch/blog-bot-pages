@@ -847,10 +847,18 @@
    ],
    "first_seen": "2026-12-25",
    "fresh": true
+  },
+  "https://hallaha2.blogspot.com/2026/12/blog-post_888.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-25"
+   ],
+   "first_seen": "2026-12-25",
+   "fresh": true
   }
  },
  "day": {
   "date": "2026-12-25",
-  "n": 10
+  "n": 11
  }
 }
