@@ -872,10 +872,18 @@
    ],
    "first_seen": "2026-12-26",
    "fresh": true
+  },
+  "https://hallaha2.blogspot.com/2026/12/apk.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-26"
+   ],
+   "first_seen": "2026-12-26",
+   "fresh": true
   }
  },
  "day": {
   "date": "2026-12-26",
-  "n": 10
+  "n": 11
  }
 }
