@@ -41,10 +41,18 @@
    ],
    "first_seen": "2026-12-27",
    "fresh": true
+  },
+  "https://depannix.blogspot.com/2026/12/google-play-ne-fonctionne-pas-sur-ma.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-27"
+   ],
+   "first_seen": "2026-12-27",
+   "fresh": true
   }
  },
  "day": {
   "date": "2026-12-27",
-  "n": 3
+  "n": 4
  }
 }

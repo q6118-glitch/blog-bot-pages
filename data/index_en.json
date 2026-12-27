@@ -962,10 +962,18 @@
    ],
    "first_seen": "2026-12-27",
    "fresh": true
+  },
+  "https://fixwise2.blogspot.com/2026/12/bluetooth-wont-turn-on-android-here-is.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-27"
+   ],
+   "first_seen": "2026-12-27",
+   "fresh": true
   }
  },
  "day": {
   "date": "2026-12-27",
-  "n": 10
+  "n": 11
  }
 }
