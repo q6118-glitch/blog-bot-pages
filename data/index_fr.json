@@ -21,7 +21,8 @@
   "https://depannix.blogspot.com/2026/12/telephone-qui-chauffe-et-se-decharge.html": {
    "status": "pending",
    "requests": [
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-28"
    ],
    "first_seen": "2026-12-25",
    "fresh": true
@@ -49,10 +50,18 @@
    ],
    "first_seen": "2026-12-27",
    "fresh": true
+  },
+  "https://depannix.blogspot.com/2026/12/code-secret-telephone-oppo-comment.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-28"
+   ],
+   "first_seen": "2026-12-28",
+   "fresh": true
   }
  },
  "day": {
-  "date": "2026-12-27",
-  "n": 4
+  "date": "2026-12-28",
+  "n": 2
  }
 }
