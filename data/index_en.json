@@ -1020,10 +1020,18 @@
    ],
    "first_seen": "2026-12-30",
    "fresh": true
+  },
+  "https://fixwise2.blogspot.com/2026/12/fix-phone-not-receiving-texts.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-30"
+   ],
+   "first_seen": "2026-12-30",
+   "fresh": true
   }
  },
  "day": {
   "date": "2026-12-30",
-  "n": 10
+  "n": 11
  }
 }

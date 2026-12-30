@@ -87,10 +87,18 @@
    ],
    "first_seen": "2026-12-30",
    "fresh": true
+  },
+  "https://depannix.blogspot.com/2026/12/secret-of-mimic-sur-mobile-faut-il.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-30"
+   ],
+   "first_seen": "2026-12-30",
+   "fresh": true
   }
  },
  "day": {
   "date": "2026-12-30",
-  "n": 5
+  "n": 6
  }
 }
