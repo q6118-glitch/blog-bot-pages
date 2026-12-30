@@ -4,7 +4,8 @@
    "status": "pending",
    "requests": [
     "2026-12-24",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-30"
    ],
    "first_seen": "2026-12-23",
    "fresh": false
@@ -13,7 +14,8 @@
    "status": "pending",
    "requests": [
     "2026-12-24",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-30"
    ],
    "first_seen": "2026-12-24",
    "fresh": true
@@ -39,7 +41,8 @@
   "https://depannix.blogspot.com/2026/12/comment-transferer-des-photos-dun.html": {
    "status": "pending",
    "requests": [
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-30"
    ],
    "first_seen": "2026-12-27",
    "fresh": true
@@ -47,7 +50,8 @@
   "https://depannix.blogspot.com/2026/12/google-play-ne-fonctionne-pas-sur-ma.html": {
    "status": "pending",
    "requests": [
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-30"
    ],
    "first_seen": "2026-12-27",
    "fresh": true
@@ -75,10 +79,18 @@
    ],
    "first_seen": "2026-12-29",
    "fresh": true
+  },
+  "https://depannix.blogspot.com/2026/12/android-bloquer-une-plage-de-numeros.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-30"
+   ],
+   "first_seen": "2026-12-30",
+   "fresh": true
   }
  },
  "day": {
-  "date": "2026-12-29",
-  "n": 3
+  "date": "2026-12-30",
+  "n": 5
  }
 }

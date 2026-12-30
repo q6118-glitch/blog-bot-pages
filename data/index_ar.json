@@ -730,7 +730,8 @@
    "status": "pending",
    "requests": [
     "2026-12-17",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-30"
    ],
    "first_seen": "2026-12-17",
    "fresh": true
@@ -739,7 +740,8 @@
    "status": "pending",
    "requests": [
     "2026-12-17",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-30"
    ],
    "first_seen": "2026-12-17",
    "fresh": true
@@ -748,7 +750,8 @@
    "status": "pending",
    "requests": [
     "2026-12-18",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-30"
    ],
    "first_seen": "2026-12-18",
    "fresh": true
@@ -757,7 +760,8 @@
    "status": "pending",
    "requests": [
     "2026-12-18",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-30"
    ],
    "first_seen": "2026-12-18",
    "fresh": true
@@ -909,7 +913,8 @@
   "https://hallaha2.blogspot.com/2026/12/blog-post_27.html": {
    "status": "pending",
    "requests": [
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-30"
    ],
    "first_seen": "2026-12-27",
    "fresh": true
@@ -945,10 +950,18 @@
    ],
    "first_seen": "2026-12-29",
    "fresh": true
+  },
+  "https://hallaha2.blogspot.com/2026/12/blog-post_30.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-30"
+   ],
+   "first_seen": "2026-12-30",
+   "fresh": true
   }
  },
  "day": {
-  "date": "2026-12-29",
-  "n": 10
+  "date": "2026-12-30",
+  "n": 6
  }
 }
