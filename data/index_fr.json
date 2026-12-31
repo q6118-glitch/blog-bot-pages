@@ -24,7 +24,8 @@
    "status": "pending",
    "requests": [
     "2026-12-25",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-31"
    ],
    "first_seen": "2026-12-25",
    "fresh": true
@@ -59,7 +60,8 @@
   "https://depannix.blogspot.com/2026/12/code-secret-telephone-oppo-comment.html": {
    "status": "pending",
    "requests": [
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-31"
    ],
    "first_seen": "2026-12-28",
    "fresh": true
@@ -95,10 +97,18 @@
    ],
    "first_seen": "2026-12-30",
    "fresh": true
+  },
+  "https://depannix.blogspot.com/2026/12/facebook-neuves-maisons-guide-pratique.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-31"
+   ],
+   "first_seen": "2026-12-31",
+   "fresh": true
   }
  },
  "day": {
-  "date": "2026-12-30",
-  "n": 6
+  "date": "2026-12-31",
+  "n": 3
  }
 }

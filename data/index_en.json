@@ -912,7 +912,8 @@
   "https://fixwise2.blogspot.com/2026/12/what-drains-phone-battery-most-hidden.html": {
    "status": "pending",
    "requests": [
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-31"
    ],
    "first_seen": "2026-12-23",
    "fresh": true
@@ -920,7 +921,8 @@
   "https://fixwise2.blogspot.com/2026/12/whatsapp-keeps-closing-when-i-open-it.html": {
    "status": "pending",
    "requests": [
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-31"
    ],
    "first_seen": "2026-12-23",
    "fresh": true
@@ -928,7 +930,8 @@
   "https://fixwise2.blogspot.com/2026/12/samsung-galaxy-a51-keeps-freezing-and.html": {
    "status": "pending",
    "requests": [
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-31"
    ],
    "first_seen": "2026-12-23",
    "fresh": true
@@ -936,7 +939,8 @@
   "https://fixwise2.blogspot.com/2026/12/clear-cache-mac-safe-guide-to-speed-up.html": {
    "status": "pending",
    "requests": [
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-31"
    ],
    "first_seen": "2026-12-24",
    "fresh": true
@@ -944,7 +948,8 @@
   "https://fixwise2.blogspot.com/2026/12/phone-hacked-sim-card-signs-fixes-and.html": {
    "status": "pending",
    "requests": [
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-31"
    ],
    "first_seen": "2026-12-24",
    "fresh": true
@@ -952,7 +957,8 @@
   "https://fixwise2.blogspot.com/2026/12/what-is-draining-my-android-battery-fix.html": {
    "status": "pending",
    "requests": [
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-31"
    ],
    "first_seen": "2026-12-25",
    "fresh": true
@@ -960,7 +966,8 @@
   "https://fixwise2.blogspot.com/2026/12/iphone-wont-go-into-silent-mode-easy.html": {
    "status": "pending",
    "requests": [
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-31"
    ],
    "first_seen": "2026-12-26",
    "fresh": true
@@ -968,7 +975,8 @@
   "https://fixwise2.blogspot.com/2026/12/is-your-phone-hacked-real-signs-what-to.html": {
    "status": "pending",
    "requests": [
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-31"
    ],
    "first_seen": "2026-12-26",
    "fresh": true
@@ -976,7 +984,8 @@
   "https://fixwise2.blogspot.com/2026/12/whatsapp-not-connecting-here-is-how-to.html": {
    "status": "pending",
    "requests": [
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-31"
    ],
    "first_seen": "2026-12-27",
    "fresh": true
@@ -1028,10 +1037,18 @@
    ],
    "first_seen": "2026-12-30",
    "fresh": true
+  },
+  "https://fixwise2.blogspot.com/2026/12/whatsapp-how-not-to-appear-online.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-31"
+   ],
+   "first_seen": "2026-12-31",
+   "fresh": true
   }
  },
  "day": {
-  "date": "2026-12-30",
-  "n": 11
+  "date": "2026-12-31",
+  "n": 10
  }
 }
