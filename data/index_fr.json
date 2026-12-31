@@ -105,10 +105,18 @@
    ],
    "first_seen": "2026-12-31",
    "fresh": true
+  },
+  "https://depannix.blogspot.com/2026/12/bluetooth-ne-detecte-rien-solutions.html": {
+   "status": "pending",
+   "requests": [
+    "2026-12-31"
+   ],
+   "first_seen": "2026-12-31",
+   "fresh": true
   }
  },
  "day": {
   "date": "2026-12-31",
-  "n": 3
+  "n": 4
  }
 }
