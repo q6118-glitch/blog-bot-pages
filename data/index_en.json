@@ -993,7 +993,8 @@
   "https://fixwise2.blogspot.com/2026/12/bluetooth-wont-turn-on-android-here-is.html": {
    "status": "pending",
    "requests": [
-    "2026-12-27"
+    "2026-12-27",
+    "2027-01-01"
    ],
    "first_seen": "2026-12-27",
    "fresh": true
@@ -1001,7 +1002,8 @@
   "https://fixwise2.blogspot.com/2026/12/android-phone-wi-fi-keeps-disconnecting.html": {
    "status": "pending",
    "requests": [
-    "2026-12-29"
+    "2026-12-29",
+    "2027-01-01"
    ],
    "first_seen": "2026-12-29",
    "fresh": true
@@ -1009,7 +1011,8 @@
   "https://fixwise2.blogspot.com/2026/12/tiktok-not-letting-me-send-comments.html": {
    "status": "pending",
    "requests": [
-    "2026-12-29"
+    "2026-12-29",
+    "2027-01-01"
    ],
    "first_seen": "2026-12-29",
    "fresh": true
@@ -1017,7 +1020,8 @@
   "https://fixwise2.blogspot.com/2026/12/phone-slow-after-ios-27-here-is-why-and.html": {
    "status": "pending",
    "requests": [
-    "2026-12-29"
+    "2026-12-29",
+    "2027-01-01"
    ],
    "first_seen": "2026-12-29",
    "fresh": true
@@ -1053,10 +1057,18 @@
    ],
    "first_seen": "2026-12-31",
    "fresh": true
+  },
+  "https://fixwise2.blogspot.com/2027/01/android-phone-keeps-restarting-how-to.html": {
+   "status": "pending",
+   "requests": [
+    "2027-01-01"
+   ],
+   "first_seen": "2027-01-01",
+   "fresh": true
   }
  },
  "day": {
-  "date": "2026-12-31",
-  "n": 11
+  "date": "2027-01-01",
+  "n": 5
  }
 }
