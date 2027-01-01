@@ -34,7 +34,8 @@
    "status": "pending",
    "requests": [
     "2026-12-26",
-    "2026-12-29"
+    "2026-12-29",
+    "2027-01-01"
    ],
    "first_seen": "2026-12-26",
    "fresh": true
@@ -69,7 +70,8 @@
   "https://depannix.blogspot.com/2026/12/whatsapp-reste-bloque-sur-connexion.html": {
    "status": "pending",
    "requests": [
-    "2026-12-29"
+    "2026-12-29",
+    "2027-01-01"
    ],
    "first_seen": "2026-12-29",
    "fresh": true
@@ -77,7 +79,8 @@
   "https://depannix.blogspot.com/2026/12/espace-stockage-telephone-plein-nos.html": {
    "status": "pending",
    "requests": [
-    "2026-12-29"
+    "2026-12-29",
+    "2027-01-01"
    ],
    "first_seen": "2026-12-29",
    "fresh": true
@@ -113,10 +116,18 @@
    ],
    "first_seen": "2026-12-31",
    "fresh": true
+  },
+  "https://depannix.blogspot.com/2027/01/batterie-telephone-se-vide-vite-causes.html": {
+   "status": "pending",
+   "requests": [
+    "2027-01-01"
+   ],
+   "first_seen": "2027-01-01",
+   "fresh": true
   }
  },
  "day": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "n": 4
  }
 }

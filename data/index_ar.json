@@ -860,7 +860,8 @@
    "status": "pending",
    "requests": [
     "2026-12-23",
-    "2026-12-29"
+    "2026-12-29",
+    "2027-01-01"
    ],
    "first_seen": "2026-12-23",
    "fresh": true
@@ -869,7 +870,8 @@
    "status": "pending",
    "requests": [
     "2026-12-23",
-    "2026-12-29"
+    "2026-12-29",
+    "2027-01-01"
    ],
    "first_seen": "2026-12-23",
    "fresh": true
@@ -878,7 +880,8 @@
    "status": "pending",
    "requests": [
     "2026-12-24",
-    "2026-12-29"
+    "2026-12-29",
+    "2027-01-01"
    ],
    "first_seen": "2026-12-24",
    "fresh": true
@@ -887,7 +890,8 @@
    "status": "pending",
    "requests": [
     "2026-12-25",
-    "2026-12-29"
+    "2026-12-29",
+    "2027-01-01"
    ],
    "first_seen": "2026-12-25",
    "fresh": true
@@ -896,7 +900,8 @@
    "status": "pending",
    "requests": [
     "2026-12-25",
-    "2026-12-29"
+    "2026-12-29",
+    "2027-01-01"
    ],
    "first_seen": "2026-12-25",
    "fresh": true
@@ -905,7 +910,8 @@
    "status": "pending",
    "requests": [
     "2026-12-26",
-    "2026-12-29"
+    "2026-12-29",
+    "2027-01-01"
    ],
    "first_seen": "2026-12-26",
    "fresh": true
@@ -914,7 +920,8 @@
    "status": "pending",
    "requests": [
     "2026-12-26",
-    "2026-12-29"
+    "2026-12-29",
+    "2027-01-01"
    ],
    "first_seen": "2026-12-26",
    "fresh": true
@@ -931,7 +938,8 @@
   "https://hallaha2.blogspot.com/2026/12/blog-post_28.html": {
    "status": "pending",
    "requests": [
-    "2026-12-28"
+    "2026-12-28",
+    "2027-01-01"
    ],
    "first_seen": "2026-12-28",
    "fresh": true
@@ -939,7 +947,8 @@
   "https://hallaha2.blogspot.com/2026/12/blog-post_489.html": {
    "status": "pending",
    "requests": [
-    "2026-12-29"
+    "2026-12-29",
+    "2027-01-01"
    ],
    "first_seen": "2026-12-29",
    "fresh": true
@@ -983,10 +992,18 @@
    ],
    "first_seen": "2026-12-31",
    "fresh": true
+  },
+  "https://hallaha2.blogspot.com/2027/01/blog-post.html": {
+   "status": "pending",
+   "requests": [
+    "2027-01-01"
+   ],
+   "first_seen": "2027-01-01",
+   "fresh": true
   }
  },
  "day": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "n": 10
  }
 }
