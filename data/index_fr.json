@@ -5,7 +5,8 @@
    "requests": [
     "2026-12-24",
     "2026-12-27",
-    "2026-12-30"
+    "2026-12-30",
+    "2027-01-02"
    ],
    "first_seen": "2026-12-23",
    "fresh": false
@@ -15,7 +16,8 @@
    "requests": [
     "2026-12-24",
     "2026-12-27",
-    "2026-12-30"
+    "2026-12-30",
+    "2027-01-02"
    ],
    "first_seen": "2026-12-24",
    "fresh": true
@@ -44,7 +46,8 @@
    "status": "pending",
    "requests": [
     "2026-12-27",
-    "2026-12-30"
+    "2026-12-30",
+    "2027-01-02"
    ],
    "first_seen": "2026-12-27",
    "fresh": true
@@ -53,7 +56,8 @@
    "status": "pending",
    "requests": [
     "2026-12-27",
-    "2026-12-30"
+    "2026-12-30",
+    "2027-01-02"
    ],
    "first_seen": "2026-12-27",
    "fresh": true
@@ -88,7 +92,8 @@
   "https://depannix.blogspot.com/2026/12/android-bloquer-une-plage-de-numeros.html": {
    "status": "pending",
    "requests": [
-    "2026-12-30"
+    "2026-12-30",
+    "2027-01-02"
    ],
    "first_seen": "2026-12-30",
    "fresh": true
@@ -96,7 +101,8 @@
   "https://depannix.blogspot.com/2026/12/secret-of-mimic-sur-mobile-faut-il.html": {
    "status": "pending",
    "requests": [
-    "2026-12-30"
+    "2026-12-30",
+    "2027-01-02"
    ],
    "first_seen": "2026-12-30",
    "fresh": true
@@ -132,10 +138,18 @@
    ],
    "first_seen": "2027-01-01",
    "fresh": true
+  },
+  "https://depannix.blogspot.com/2027/01/iphone-bloque-en-mode-recuperation-que.html": {
+   "status": "pending",
+   "requests": [
+    "2027-01-02"
+   ],
+   "first_seen": "2027-01-02",
+   "fresh": true
   }
  },
  "day": {
-  "date": "2027-01-01",
-  "n": 5
+  "date": "2027-01-02",
+  "n": 7
  }
 }

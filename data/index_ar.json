@@ -731,7 +731,8 @@
    "requests": [
     "2026-12-17",
     "2026-12-27",
-    "2026-12-30"
+    "2026-12-30",
+    "2027-01-02"
    ],
    "first_seen": "2026-12-17",
    "fresh": true
@@ -741,7 +742,8 @@
    "requests": [
     "2026-12-17",
     "2026-12-27",
-    "2026-12-30"
+    "2026-12-30",
+    "2027-01-02"
    ],
    "first_seen": "2026-12-17",
    "fresh": true
@@ -751,7 +753,8 @@
    "requests": [
     "2026-12-18",
     "2026-12-27",
-    "2026-12-30"
+    "2026-12-30",
+    "2027-01-02"
    ],
    "first_seen": "2026-12-18",
    "fresh": true
@@ -761,7 +764,8 @@
    "requests": [
     "2026-12-18",
     "2026-12-27",
-    "2026-12-30"
+    "2026-12-30",
+    "2027-01-02"
    ],
    "first_seen": "2026-12-18",
    "fresh": true
@@ -930,7 +934,8 @@
    "status": "pending",
    "requests": [
     "2026-12-27",
-    "2026-12-30"
+    "2026-12-30",
+    "2027-01-02"
    ],
    "first_seen": "2026-12-27",
    "fresh": true
@@ -956,7 +961,8 @@
   "https://hallaha2.blogspot.com/2026/12/blog-post_29.html": {
    "status": "pending",
    "requests": [
-    "2026-12-29"
+    "2026-12-29",
+    "2027-01-02"
    ],
    "first_seen": "2026-12-29",
    "fresh": true
@@ -964,7 +970,8 @@
   "https://hallaha2.blogspot.com/2026/12/blog-post_82.html": {
    "status": "pending",
    "requests": [
-    "2026-12-29"
+    "2026-12-29",
+    "2027-01-02"
    ],
    "first_seen": "2026-12-29",
    "fresh": true
@@ -972,7 +979,8 @@
   "https://hallaha2.blogspot.com/2026/12/blog-post_30.html": {
    "status": "pending",
    "requests": [
-    "2026-12-30"
+    "2026-12-30",
+    "2027-01-02"
    ],
    "first_seen": "2026-12-30",
    "fresh": true
@@ -980,7 +988,8 @@
   "https://hallaha2.blogspot.com/2026/12/2fa.html": {
    "status": "pending",
    "requests": [
-    "2026-12-30"
+    "2026-12-30",
+    "2027-01-02"
    ],
    "first_seen": "2026-12-30",
    "fresh": true
@@ -1008,10 +1017,18 @@
    ],
    "first_seen": "2027-01-01",
    "fresh": true
+  },
+  "https://hallaha2.blogspot.com/2027/01/blog-post_02.html": {
+   "status": "pending",
+   "requests": [
+    "2027-01-02"
+   ],
+   "first_seen": "2027-01-02",
+   "fresh": true
   }
  },
  "day": {
-  "date": "2027-01-01",
-  "n": 11
+  "date": "2027-01-02",
+  "n": 10
  }
 }
